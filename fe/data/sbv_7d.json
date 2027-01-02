@@ -1,1 +1,1 @@
-{"generated_at":"2027-01-01T22:59:59.803857","data":{"period":"7d","count":2,"dates":["2026-12-25","2026-12-30"],"overnight":[3.07,0.33],"month_1":[8.46,9.73],"month_3":[9.0,8.91],"rediscount":[3.0,3.0],"refinancing":[4.5,4.5]}}
+{"generated_at":"2027-01-02T04:01:03.773769","data":{"period":"7d","count":1,"dates":["2026-12-30"],"overnight":[0.33],"month_1":[9.73],"month_3":[8.91],"rediscount":[3.0],"refinancing":[4.5]}}
